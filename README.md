@@ -1,7 +1,7 @@
-About r-gtable-feedstock
+About pm5
 ========================
 
-Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/r-gtable-feedstock/blob/main/LICENSE.txt)
+Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/pm5/blob/main/LICENSE.txt)
 
 Home: https://gtable.r-lib.org
 
@@ -18,7 +18,7 @@ Current build status
 <table><tr><td>All platforms:</td>
     <td>
       <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=1225&branchName=main">
-        <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/r-gtable-feedstock?branchName=main">
+        <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/pm5?branchName=main">
       </a>
     </td>
   </tr>
@@ -68,7 +68,7 @@ mamba search r-gtable --channel conda-forge
 Alternatively, `mamba repoquery` may provide more information:
 
 ```
-# Search all versions available on your platform:
+# pm5
 mamba repoquery search r-gtable --channel conda-forge
 
 # List packages depending on `r-gtable`:
@@ -120,7 +120,7 @@ Terminology
                   produce the finished article (built conda distributions)
 
 
-Updating r-gtable-feedstock
+Updating pm5
 ===========================
 
 If you would like to improve the r-gtable recipe or build a new
@@ -130,7 +130,7 @@ opportunity to confirm that the changes result in a successful build. Once
 merged, the recipe will be re-built and uploaded automatically to the
 `conda-forge` channel, whereupon the built conda packages will be available for
 everybody to install and use from the `conda-forge` channel.
-Note that all branches in the conda-forge/r-gtable-feedstock are
+Note that all branches in the conda-forge/pm5 are
 immediately built and any created packages are uploaded, so PRs should be based
 on branches in forks and branches in the main repository should only be used to
 build distinct package versions.
