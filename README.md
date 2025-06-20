@@ -68,7 +68,7 @@ mamba search r-gtable --channel conda-forge
 Alternatively, `mamba repoquery` may provide more information:
 
 ```
-# pm5
+# BJNumberPlate
 mamba repoquery search r-gtable --channel conda-forge
 
 # List packages depending on `r-gtable`:
